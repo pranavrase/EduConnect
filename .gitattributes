@@ -1,0 +1,2 @@
+# Store text files with LF, so they are the same on Windows and Linux
+* text=auto
